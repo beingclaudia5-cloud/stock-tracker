@@ -1,0 +1,26 @@
+{
+  "Hair spray": {
+    "price": 120.0,
+    "qty": 10
+  },
+  "Hair Spray ": {
+    "price": 120.0,
+    "qty": 10
+  },
+  "Mosturiser": {
+    "price": 75.0,
+    "qty": 15
+  },
+  "Edge Control": {
+    "price": 150.0,
+    "qty": 8
+  },
+  "Conditioner": {
+    "price": 250.0,
+    "qty": 25
+  },
+  "Hair Oil": {
+    "price": 68.0,
+    "qty": 12
+  }
+}
